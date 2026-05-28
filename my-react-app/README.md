@@ -1,16 +1,43 @@
-# React + Vite
+# my-react-app
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small Vite + React project you created while experimenting with components and simple state.
 
-Currently, two official plugins are available:
+What you did
+- Created the project scaffold with Vite and React.
+- Implemented components: `App.jsx`, `Counter.jsx`, and `MyComponent.jsx` under `src/`.
+- Added global styles in `index.css` and placed static assets in `src/assets` and `public/`.
+- Bootstrapped the app in `main.jsx` and configured development with Vite.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Key files
+- `src/App.jsx`: Application root, composes the page and imports other components.
+- `src/Counter.jsx`: A simple counter demonstrating `useState` and event handling.
+- `src/MyComponent.jsx`: An example reusable component you added.
+- `src/main.jsx`: React entry point that renders `App` into the DOM.
+- `index.html` / `public/`: Static HTML and public assets served by Vite.
 
-## React Compiler
+How to run
+1. Install dependencies:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```
+npm install
+```
 
-## Expanding the ESLint configuration
+2. Start development server with HMR:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+npm run dev
+```
+
+3. Build for production:
+
+```
+npm run build
+```
+
+4. Preview the production build locally:
+
+```
+npm run preview
+```
+
+
